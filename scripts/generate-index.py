@@ -22,7 +22,7 @@ class Bufo:
 
 def main():
     repo_root = Path(__file__).parent.parent
-    bufo_folder = repo_root / "all-the-bufo"
+    bufo_folder = repo_root / "bufos"
 
     files_by_stem = {}
     bufos = []
@@ -46,7 +46,7 @@ def main():
         print("| name | image |", file=f)
         print("| - | - |", file=f)
         for b in bufos:
-            print(f"| {b} | ![{b}](all-the-bufo/{b}) |", file=f)
+            print(f"| {b} | ![{b}](bufos/{b}) |", file=f)
 
 
 if __name__ == "__main__":
