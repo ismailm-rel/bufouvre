@@ -437,7 +437,6 @@
 | bufo-furiously-trying-to-cycle-but-legs-too-short.gif | ![bufo-furiously-trying-to-cycle-but-legs-too-short.gif](bufos/bufo-furiously-trying-to-cycle-but-legs-too-short.gif) |
 | bufo-furiously-writes-an-epic-update.gif | ![bufo-furiously-writes-an-epic-update.gif](bufos/bufo-furiously-writes-an-epic-update.gif) |
 | bufo-furiously-writes-you-a-peer-review.gif | ![bufo-furiously-writes-you-a-peer-review.gif](bufos/bufo-furiously-writes-you-a-peer-review.gif) |
-| bufo-futbol.gif | ![bufo-futbol.gif](bufos/bufo-futbol.gif) |
 | bufo-futbol.png | ![bufo-futbol.png](bufos/bufo-futbol.png) |
 | bufo-fußball.png | ![bufo-fußball.png](bufos/bufo-fußball.png) |
 | bufo-gamer.png | ![bufo-gamer.png](bufos/bufo-gamer.png) |
@@ -578,7 +577,6 @@
 | bufo-i-just-love-it-so-much.png | ![bufo-i-just-love-it-so-much.png](bufos/bufo-i-just-love-it-so-much.png) |
 | bufo-ice-cream.png | ![bufo-ice-cream.png](bufos/bufo-ice-cream.png) |
 | bufo-idk-but-okay-i-guess-so.png | ![bufo-idk-but-okay-i-guess-so.png](bufos/bufo-idk-but-okay-i-guess-so.png) |
-| bufo-idk.png | ![bufo-idk.png](bufos/bufo-idk.png) |
 | bufo-im-in-danger.png | ![bufo-im-in-danger.png](bufos/bufo-im-in-danger.png) |
 | bufo-imposter.png | ![bufo-imposter.png](bufos/bufo-imposter.png) |
 | bufo-in-a-pear-tree.png | ![bufo-in-a-pear-tree.png](bufos/bufo-in-a-pear-tree.png) |
@@ -645,14 +643,12 @@
 | bufo-is-ready-to-consume-his-daily-sodium-intake-in-one-sitting.png | ![bufo-is-ready-to-consume-his-daily-sodium-intake-in-one-sitting.png](bufos/bufo-is-ready-to-consume-his-daily-sodium-intake-in-one-sitting.png) |
 | bufo-is-ready-to-eat.png | ![bufo-is-ready-to-eat.png](bufos/bufo-is-ready-to-eat.png) |
 | bufo-is-ready-to-riot.png | ![bufo-is-ready-to-riot.png](bufos/bufo-is-ready-to-riot.png) |
-| bufo-is-ready-to-slay-the-dragon.png | ![bufo-is-ready-to-slay-the-dragon.png](bufos/bufo-is-ready-to-slay-the-dragon.png) |
 | bufo-is-romantic.png | ![bufo-is-romantic.png](bufos/bufo-is-romantic.png) |
 | bufo-is-sad-no-one-complimented-their-agent-47-cosplay.png | ![bufo-is-sad-no-one-complimented-their-agent-47-cosplay.png](bufos/bufo-is-sad-no-one-complimented-their-agent-47-cosplay.png) |
 | bufo-is-safe-behind-bars.gif | ![bufo-is-safe-behind-bars.gif](bufos/bufo-is-safe-behind-bars.gif) |
 | bufo-is-sharpay.png | ![bufo-is-sharpay.png](bufos/bufo-is-sharpay.png) |
 | bufo-is-so-happy-youre-here.png | ![bufo-is-so-happy-youre-here.png](bufos/bufo-is-so-happy-youre-here.png) |
 | bufo-is-struggling-to-stay-awake-after-ordering-the-beef-wellington-at-lunch.png | ![bufo-is-struggling-to-stay-awake-after-ordering-the-beef-wellington-at-lunch.png](bufos/bufo-is-struggling-to-stay-awake-after-ordering-the-beef-wellington-at-lunch.png) |
-| bufo-is-the-perfect-human-form.png | ![bufo-is-the-perfect-human-form.png](bufos/bufo-is-the-perfect-human-form.png) |
 | bufo-is-unconcerned.png | ![bufo-is-unconcerned.png](bufos/bufo-is-unconcerned.png) |
 | bufo-is-up-to-something.png | ![bufo-is-up-to-something.png](bufos/bufo-is-up-to-something.png) |
 | bufo-is-very-upset-now.png | ![bufo-is-very-upset-now.png](bufos/bufo-is-very-upset-now.png) |
@@ -826,7 +822,6 @@
 | bufo-noodles.gif | ![bufo-noodles.gif](bufos/bufo-noodles.gif) |
 | bufo-nope.gif | ![bufo-nope.gif](bufos/bufo-nope.gif) |
 | bufo-nosy.png | ![bufo-nosy.png](bufos/bufo-nosy.png) |
-| bufo-not-bad-by-dalle.png | ![bufo-not-bad-by-dalle.png](bufos/bufo-not-bad-by-dalle.png) |
 | bufo-not-my-problem.png | ![bufo-not-my-problem.png](bufos/bufo-not-my-problem.png) |
 | bufo-not-respecting-your-personal-space.png | ![bufo-not-respecting-your-personal-space.png](bufos/bufo-not-respecting-your-personal-space.png) |
 | bufo-notice-me-senpai.gif | ![bufo-notice-me-senpai.gif](bufos/bufo-notice-me-senpai.gif) |
@@ -1012,7 +1007,6 @@
 | bufo-offers-you-a-suspiciously-not-urgent-ticket.png | ![bufo-offers-you-a-suspiciously-not-urgent-ticket.png](bufos/bufo-offers-you-a-suspiciously-not-urgent-ticket.png) |
 | bufo-offers-you-an-urgent-ticket.png | ![bufo-offers-you-an-urgent-ticket.png](bufos/bufo-offers-you-an-urgent-ticket.png) |
 | bufo-offers-you-dangerously-high-rate-limits.png | ![bufo-offers-you-dangerously-high-rate-limits.png](bufos/bufo-offers-you-dangerously-high-rate-limits.png) |
-| bufo-offers-you-his-crypto-before-he-pumps-and-dumps-it.png | ![bufo-offers-you-his-crypto-before-he-pumps-and-dumps-it.png](bufos/bufo-offers-you-his-crypto-before-he-pumps-and-dumps-it.png) |
 | bufo-offers-you-logs.png | ![bufo-offers-you-logs.png](bufos/bufo-offers-you-logs.png) |
 | bufo-offers-you-money-in-this-trying-time.png | ![bufo-offers-you-money-in-this-trying-time.png](bufos/bufo-offers-you-money-in-this-trying-time.png) |
 | bufo-offers-you-the-best-emoji-culture-ever.png | ![bufo-offers-you-the-best-emoji-culture-ever.png](bufos/bufo-offers-you-the-best-emoji-culture-ever.png) |
@@ -1131,7 +1125,6 @@
 | bufo-rainbow.gif | ![bufo-rainbow.gif](bufos/bufo-rainbow.gif) |
 | bufo-raised-hand.png | ![bufo-raised-hand.png](bufos/bufo-raised-hand.png) |
 | bufo-ramen.gif | ![bufo-ramen.gif](bufos/bufo-ramen.gif) |
-| bufo-ran-out-of-tokens.png | ![bufo-ran-out-of-tokens.png](bufos/bufo-ran-out-of-tokens.png) |
 | bufo-reading.png | ![bufo-reading.png](bufos/bufo-reading.png) |
 | bufo-reads-and-analyzes-doc-intensifies.gif | ![bufo-reads-and-analyzes-doc-intensifies.gif](bufos/bufo-reads-and-analyzes-doc-intensifies.gif) |
 | bufo-reads-and-analyzes-doc.png | ![bufo-reads-and-analyzes-doc.png](bufos/bufo-reads-and-analyzes-doc.png) |
@@ -1398,7 +1391,6 @@
 | bufo-tired-yes.gif | ![bufo-tired-yes.gif](bufos/bufo-tired-yes.gif) |
 | bufo-tired.png | ![bufo-tired.png](bufos/bufo-tired.png) |
 | bufo-toad.png | ![bufo-toad.png](bufos/bufo-toad.png) |
-| bufo-toast.png | ![bufo-toast.png](bufos/bufo-toast.png) |
 | bufo-tofu.png | ![bufo-tofu.png](bufos/bufo-tofu.png) |
 | bufo-toilet-rocket.gif | ![bufo-toilet-rocket.gif](bufos/bufo-toilet-rocket.gif) |
 | bufo-tomato.png | ![bufo-tomato.png](bufos/bufo-tomato.png) |
@@ -1479,10 +1471,8 @@
 | bufo-wears-the-cone-of-shame.png | ![bufo-wears-the-cone-of-shame.png](bufos/bufo-wears-the-cone-of-shame.png) |
 | bufo-wedding.png | ![bufo-wedding.png](bufos/bufo-wedding.png) |
 | bufo-welcome.png | ![bufo-welcome.png](bufos/bufo-welcome.png) |
-| bufo-welp.png | ![bufo-welp.png](bufos/bufo-welp.png) |
 | bufo-whack.gif | ![bufo-whack.gif](bufos/bufo-whack.gif) |
 | bufo-what-are-you-doing-with-that.png | ![bufo-what-are-you-doing-with-that.png](bufos/bufo-what-are-you-doing-with-that.png) |
-| bufo-what-did-you-just-say.png | ![bufo-what-did-you-just-say.png](bufos/bufo-what-did-you-just-say.png) |
 | bufo-what-have-i-done.png | ![bufo-what-have-i-done.png](bufos/bufo-what-have-i-done.png) |
 | bufo-what-have-you-done.png | ![bufo-what-have-you-done.png](bufos/bufo-what-have-you-done.png) |
 | bufo-what-if.png | ![bufo-what-if.png](bufos/bufo-what-if.png) |
